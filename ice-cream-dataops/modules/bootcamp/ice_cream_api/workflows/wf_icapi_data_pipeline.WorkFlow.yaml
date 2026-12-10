@@ -1,0 +1,4 @@
+externalId: wf_icapi_data_pipeline
+description: Workflow that orchestrates the Ice Cream API data pipeline, including data extraction,
+  transformation, validation, and loading of source data into Cognite Data Fusion (CDF)
+  for downstream processing and analytics.
